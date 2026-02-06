@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/Solution Items/" />
+  <Project Path="ClientMesseger/ClientMesseger.csproj" />
+  <Project Path="Server/Server.csproj" />
+</Solution>
